@@ -18,13 +18,13 @@ if [ ! -f /var/www/html/.env ]; then
 
   # Create .env file with the required values
   cat <<EOF > /var/www/html/.env
-APP_NAME="${PROJECT_NAME}"
+APP_NAME="portodua"
 APP_ENV=local
 APP_KEY=base64:jU6xg8sp9ia37ypFlTVk1CAFx6MmeXRukO1W987uUzI=
 APP_DEBUG=true
 APP_TIMEZONE='Asia/Jakarta'
-APP_URL="https://${PROJECT_NAME}.test"
-ASSET_URL="https://${PROJECT_NAME}.test"
+APP_URL="https://portodua.test"
+ASSET_URL="https://portodua.test"
 DEBUGBAR_ENABLED=false
 ASSET_PREFIX=
 # ASSET_PREFIX=/dev/kit/public example in case deployed inside a folder
@@ -48,7 +48,7 @@ LOG_LEVEL=debug
 DB_CONNECTION=mariadb
 DB_HOST=db
 DB_PORT=3306
-DB_DATABASE="${PROJECT_NAME}"
+DB_DATABASE="portodua"
 DB_USERNAME=root
 DB_PASSWORD=p455w0rd
 
@@ -94,13 +94,13 @@ else
 
   # Overwrite the existing .env file with the required values
   cat <<EOF > /var/www/html/.env
-APP_NAME="${PROJECT_NAME}"
+APP_NAME="portodua"
 APP_ENV=local
 APP_KEY=base64:jU6xg8sp9ia37ypFlTVk1CAFx6MmeXRukO1W987uUzI=
 APP_DEBUG=true
 APP_TIMEZONE='Asia/Jakarta'
-APP_URL="https://${PROJECT_NAME}.test"
-ASSET_URL="https://${PROJECT_NAME}.test"
+APP_URL="https://portodua.test"
+ASSET_URL="https://portodua.test"
 DEBUGBAR_ENABLED=false
 ASSET_PREFIX=
 # ASSET_PREFIX=/dev/kit/public example in case deployed inside a folder
@@ -124,7 +124,7 @@ LOG_LEVEL=debug
 DB_CONNECTION=mariadb
 DB_HOST=db
 DB_PORT=3306
-DB_DATABASE="${PROJECT_NAME}"
+DB_DATABASE="portodua"
 DB_USERNAME=root
 DB_PASSWORD=p455w0rd
 
